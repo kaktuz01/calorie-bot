@@ -55,7 +55,7 @@ API_URL = os.environ.get("GIGACHAT_BASE_URL", "https://api.giga.chat/v1").rstrip
 # соединение с GigaChat будет проверяться; иначе проверка SSL отключается.
 CA_FILE = Path(
     os.environ.get("GIGACHAT_CA_FILE")
-    or Path(__file__).with_name("russian_trusted_root_ca.pem")
+    or Path(__file__).resolve().parent.parent / "russian_trusted_root_ca.pem"
 )
 
 MAX_IMAGE_BYTES = 15 * 1024 * 1024  # лимит GigaChat на одно изображение
