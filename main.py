@@ -1,4 +1,4 @@
-"""Точка входа для хостингов, которые запускают main.py. Весь код бота — в bot.py."""
+"""Entry point for Bothost. All bot code lives in bot.py."""
 import asyncio
 
 from bot import main
