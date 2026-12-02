@@ -42,7 +42,7 @@ log = logging.getLogger("calorie_bot")
 # ---------------------------------------------------------------------------
 # \u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438
 # ---------------------------------------------------------------------------
-TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+TELEGRAM_BOT_TOKEN = (os.environ.get("TELEGRAM_BOT_TOKEN") or os.environ.get("BOT_TOKEN") or "").strip()
 GIGACHAT_CREDENTIALS = os.environ.get("GIGACHAT_CREDENTIALS", "").strip()
 GIGACHAT_SCOPE = os.environ.get("GIGACHAT_SCOPE", "GIGACHAT_API_PERS").strip()
 GIGACHAT_MODEL = os.environ.get("GIGACHAT_MODEL", "GigaChat-2-Max").strip()
